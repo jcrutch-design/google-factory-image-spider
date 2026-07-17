@@ -1,0 +1,17 @@
+# Zyte Scrapy Cloud deploy config
+# https://shub.readthedocs.io/en/stable/configuration.html
+# https://docs.zyte.com/web-scraping/tutorial/cloud.html
+#
+# 1. Create a project at https://app.zyte.com/
+# 2. Uncomment `projects.default` and set your numeric project ID
+# 3. Run: shub login && shub deploy
+
+#projects:
+#  default: 000000
+
+stacks:
+  # Use a current Scrapy Cloud stack; update if Zyte documents a newer one.
+  default: scrapy:2.11-20241022
+
+requirements:
+  file: requirements.txt
